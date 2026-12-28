@@ -44,8 +44,8 @@ packs:
   cheatsheets:
     type: corpus
     repo: OWASP/CheatSheetSeries
-    commit: 5f2a48abb76eea3544997eb5229e7cb8b7c275e3
-    version: "20261115"
+    commit: 63bf7898cb76772a3ea491ee2841d9c12ce38c76
+    version: "20261227"
     license: CC-BY-SA-4.0
     paths:
       - cheatsheets/
